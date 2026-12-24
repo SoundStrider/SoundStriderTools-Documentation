@@ -12,7 +12,7 @@ import {themes as prismThemes} from 'prism-react-renderer';
 const config = {
   title: 'SoundStriderTools Documentation',
   tagline: 'Making tools for Unreal Engine and Wwise',
-  favicon: 'img/favicon.ico',
+  favicon: 'img/avatar.png',
 
   // Future flags, see https://docusaurus.io/docs/api/docusaurus-config#future
   future: {
@@ -92,7 +92,7 @@ const config = {
     /** @type {import('@docusaurus/preset-classic').ThemeConfig} */
     ({
       // Replace with your project's social card
-      image: 'img/docusaurus-social-card.jpg',
+      image: 'img/imbed.png',
       colorMode: {
         respectPrefersColorScheme: true,
       },
@@ -100,7 +100,7 @@ const config = {
         title: 'SoundStriderTools',
         logo: {
           alt: 'My Site Logo',
-          src: 'img/Avatar.png',
+          src: 'img/avatar.png',
         },
         items: [
           {

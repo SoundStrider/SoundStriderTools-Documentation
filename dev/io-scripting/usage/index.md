@@ -1,5 +1,6 @@
----
-sidebar_position: 3
----
+import DocCardList from '@theme/DocCardList';
 
 # How to use
+Learn how to use the IO Scripting system.
+
+<DocCardList/>
